@@ -7,7 +7,7 @@ from typing import Optional
 from .schemas import TrainRequest, ForecastRequest, BacktestRequest, TrainSummary, ForecastResponse
 from .model import ForecastModelRegistry
 
-app = FastAPI(title="Papaya Sales Forecast API")
+app = FastAPI(title="Sales Forecast API")
 
 app.add_middleware(
     CORSMiddleware,
